@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-ssr/
+build/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+backend/temp_uploads/
+.DS_Store
+.vscode/
+.idea/
+coverage/
+*.log
